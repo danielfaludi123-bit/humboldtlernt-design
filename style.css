@@ -1,0 +1,71 @@
+:root {
+    --bg:  #cee9fa;
+    --text: #0c1936;
+    --ac: #0284c7;
+    --hd: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header {
+    background-color: var(--hd);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin: 0; padding: 0;
+    flex-wrap: wrap;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 20px;
+}
+
+.faecher-raster {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.fach-karte {
+    display: block;
+    background-color: var(--hd);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(12, 25, 54, 0.12);
+}
+
+.fach-icon svg {
+    width: 28px; height: 28px;
+    color: var(--ac);
+}
+
+@media (max-width: 700px) {
+  .faecher-raster {
+    grid-template-columns: 1fr;
+  }
+  header { flex-direction: column; gap: 12px; }
+}

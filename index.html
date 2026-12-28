@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de-DE">
+<!--Vollständig selbst erstellt mit Hilfe der MDN web docs-->
+  <head>
+    <meta charset="utf-8">
+    <meta name="author" content="Daniel Faludi">
+    <meta name="author" content="Philipp Gomann">
+    <meta name="description" content="Eine Lernplattform für das Humboldt-Gymnasium Berlin-Tegel">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Humboldt lernt</title>
+    <script src="script.js" defer></script>
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+  </head>
+  <body>
+    <header>
+      <a href="#"><img src="apple-touch-icon.png" alt="Logo" width="80" height="80"></a>
+      <nav>
+        <ul>
+          <li><a href="#">Physik</a></li>
+          <li><a href="#">Chemie</a></li>
+          <li><a href="#">Biologie</a></li>
+          <li><a href="#">TIMP</a></li>
+          <li><a href="#">Informatik</a></li>
+          <li><a href="#">Ethik</a></li>
+          <li><a href="#">Politik</a></li>
+          <li><a href="#">Englisch</a></li>
+          <li><a href="#">Sandbox<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <rect x="3" y="3" width="8" height="8" rx="1.5"/>
+          <rect x="13" y="13" width="8" height="8" rx="1.5"/>
+          <path d="M13 7h8M17 3v8M7 13v8M3 17h8"/>
+          </svg></a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Was möchtest du lernen?</h1>
+      <p>Wähle ein Fach. Die Inhalte folgen dem schulinternen Curriculum.</p>
+      <section class="faecher-raster">
+        <a class="fach-karte" href="physik.html">
+          <span class="fach-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12h4"/><rect x="6" y="8" width="12" height="8" rx="1"/><path d="M18 12h4"/>
+            </svg>
+          </span>
+          <h2>Physik</h2>
+          <p>Klasse 7, 8, 9, 10</p>
+        </a>
+
+        <a class="fach-karte" href="chemie.html">
+          <span class="fach-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 3h6"/><path d="M10 3v6L5 19a1.5 1.5 0 0 0 1.4 2h11.2A1.5 1.5 0 0 0 19 19L14 9V3"/><path d="M7.5 15h9"/>
+            </svg>
+          </span>
+          <h2>Chemie</h2>
+          <p>Klasse 7, 8, 9, 10</p>
+        </a>
+
+        <a class="fach-karte" href="biologie.html">
+          <span class="fach-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"/><circle cx="10" cy="10.5" r="3"/><path d="M14.5 14.5c1.2 1 2.1 1.6 3 2"/>
+            </svg>
+          </span>
+          <h2>Biologie</h2>
+          <p>Klasse 7, 8, 9, 10</p>
+        </a>
+
+        <a class="fach-karte" href="timp.html">
+          <span class="fach-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>
+            </svg>
+          </span>
+          <h2>TIMP</h2>
+          <p>Klasse 8, 9</p>
+        </a>
+
+        <a class="fach-karte" href="informatik.html">
+          <span class="fach-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 7 4 12l5 5M15 7l5 5-5 5M13.5 4.5l-3 15"/>
+            </svg>
+          </span>
+          <h2>Informatik</h2>
+          <p>Klasse 10</p>
+        </a>
+
+        <a class="fach-karte" href="ethik.html">
+          <span class="fach-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 5v15"/><path d="M7 20h10"/><path d="M4 8h16"/><path d="M4 8 1.5 13h5z"/><path d="M20 8l-2.5 5h5z"/>
+            </svg>
+          </span>
+          <h2>Ethik</h2>
+          <p>Klasse 7, 8, 9, 10</p>
+        </a>
+
+        <a class="fach-karte" href="politik.html">
+          <span class="fach-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9 12 4l9 5"/><path d="M5.5 9v9M9.8 9v9M14.2 9v9M18.5 9v9"/><path d="M3 21h18"/>
+            </svg>
+          </span>
+          <h2>Politik</h2>
+          <p>Klasse 7, 8, 9, 10</p>
+        </a>
+
+        <a class="fach-karte" href="englisch.html">
+          <span class="fach-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H8l-5 4z"/><path d="M18 9a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-1l-3 3v-3"/>
+            </svg>
+          </span>
+          <h2>Englisch</h2>
+          <p>Klasse 5, 6, 7, 8, 9, 10</p>
+        </a>
+
+        <a class="fach-karte" href="sandbox.html">
+          <span class="fach-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/><path d="M13 7h8M17 3v8M7 13v8M3 17h8"/>
+            </svg>
+          </span>
+          <h2>Sandbox</h2>
+          <p>Interaktive Simulationen</p>
+        </a>
+      </section>
+    </main>
+    <footer>
+      <p>
+      <a href="feedback.html">Feedback &amp; Fehler melden</a> &middot; <a href="impressum.html">Impressum</a> &middot; <a href="datenschutz.html">Datenschutz</a>
+      </p>
+    </footer>
+  </body>
+</html>
