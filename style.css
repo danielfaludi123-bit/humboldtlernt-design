@@ -1,86 +1,84 @@
 :root {
-    --bg:  #cee9fa;
-    --text: #0c1936;
-    --ac: #0284c7;
-    --hd: #ffffff;
+  --bg: #cee9fa;
+  --text: #0c1936;
+  --ac: #0284c7;
+  --hd: #ffffff;
 }
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    background-color: var(--bg);
-    color: var(--text);
-    font-family: system-ui, -apple-system, sans-serif;
-    margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
 }
 
 a {
-    color: inherit;
-    text-decoration: none;
+  color: inherit;
+  text-decoration: none;
 }
 
-header {
-    background-color: var(--hd);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 12px 24px;
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 16px;
-    margin: 0; padding: 0;
-    flex-wrap: wrap;
-}
-
-main {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 32px 20px;
-}
-
-.faecher-raster {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-    margin-top: 24px;
-}
-
-.fach-karte {
-    display: block;
-    background-color: var(--hd);
-    padding: 20px;
-    border-radius: 12px;
-    border: 1px solid rgba(12, 25, 54, 0.12);
-}
-
-.fach-icon svg {
-    width: 28px; height: 28px;
-    color: var(--ac);
-}
-
-@media (max-width: 700px) {
-  .faecher-raster {
-    grid-template-columns: 1fr;
-  }
-  header { flex-direction: column; gap: 12px; }
-}
-
-a.nav {
-    padding: 5px 10px 5px 10px;
-    border: solid var(--ac);
-    border-radius: 9999px;
-}
-
-#top-bar {
+.top-bar {
   width: 100%;
   display: flex;
   justify-content: flex-end;
-  padding: 4px 24px 4px;
+  padding: 4px 24px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--hd);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.faecher-raster {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.fach-karte {
+  display: block;
+  background-color: var(--hd);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(12, 25, 54, 0.12);
+}
+
+.fach-icon svg {
+  width: 28px;
+  height: 28px;
+  color: var(--ac);
+}
+
+a.nav {
+  padding: 5px 10px;
+  border: solid var(--ac);
+  border-radius: 9999px;
 }
 
 .button-link {
@@ -95,4 +93,27 @@ a.nav {
 
 .button-link:hover {
   box-shadow: 0 4px 10px rgba(12, 25, 54, 0.18);
+}
+
+@media (max-width: 700px) {
+  .faecher-raster {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+#hinweis {
+    padding: 20px 10px 20px 10px;
+    margin: 10px 10px 10px 10px;
+    border: solid var(--ac) 10px;
+    border-radius: 20px;
+}
+
+footer {
+    text-align: center;
+    background-color: var(--hd);
 }
