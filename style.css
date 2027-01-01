@@ -21,6 +21,11 @@ a {
   text-decoration: none;
 }
 
+a:hover {
+  text-decoration: solid;
+  color: blueviolet;
+}
+
 .top-bar {
   width: 100%;
   display: flex;
@@ -75,6 +80,11 @@ main {
   color: var(--ac);
 }
 
+a.nav:hover {
+    border: solid red;
+}
+
+
 a.nav {
   padding: 5px 10px;
   border: solid var(--ac);
@@ -116,4 +126,5 @@ a.nav {
 footer {
     text-align: center;
     background-color: var(--hd);
+    padding-bottom: 20px;
 }
